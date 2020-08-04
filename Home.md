@@ -1,1 +1,1 @@
-Welcome to the umjunsik-lang wiki!
+- [구구단](./gugudan.umm)
