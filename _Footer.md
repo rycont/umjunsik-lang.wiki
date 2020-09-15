@@ -1,2 +1,1 @@
-이 페이지를 ![](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/rycont/umjunsik-lang)명이 보았지만 아무도 풀리퀘를 날리지 않았습니다........
-이슈는 하나가 열렸다가,,, 엄청난 속도로 닫혔었습니다. 그 이후로는.. 없습니다.
+이 페이지를 ![](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/rycont/umjunsik-lang)명이 보았고, 하나의 풀리퀘와 하나의 이슈가 만들어졌습니다 👍 
