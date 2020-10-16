@@ -1,1 +1,1 @@
-이 페이지를 ![](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/rycont/umjunsik-lang)명이 보았고, 하나의 풀리퀘와 하나의 이슈가 만들어졌습니다 👍 
+이 페이지를 ![](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/rycont/umjunsik-lang)명이 보았고, 두개의 풀리퀘와 하나의 이슈가 만들어졌습니다 👍 
