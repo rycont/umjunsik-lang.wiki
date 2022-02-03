@@ -1,2 +1,3 @@
 - [웃긴대학 / 엄++](http://web.humoruniv.com/board/humor/read.html?table=thema2&number=1221736)
 - [블렌딩(강원대학교 게임제작동아리) / [난해한코딩대회] 엄랭(Umjunsik-lang)](https://home.blending.kr/community_freetalkboard/711665)
+- [유튜브 / 엄준식 프로그래밍 언어 (어떤 놈이 만들었냐)](https://www.youtube.com/watch?v=G0psQ54f5zE)
